@@ -243,7 +243,7 @@
         "type": "string"
       },
       "framework_version": {
-        "const": "v09"
+        "const": "1.0.0"
       },
       "contradiction": {
         "enum": [
