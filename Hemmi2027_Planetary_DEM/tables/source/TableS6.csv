@@ -1,0 +1,14 @@
+﻿Target,Example calculation,Conditions and companion result
+Image quality,"Half-contrast spatial frequency in cycles/pixel, mean signal divided by noise SD","Report direction, exposure, blur length in pixels and saturated fraction"
+Network,Baseline / range and included ray angle in degrees,Show footprint in m/pixel and usable rays by region
+Orientation,Square root of mean squared image residual norm in pixels,"State weights and independent pose error, with correlations"
+Appearance,10 log₁₀(peak² / intensity MSE) in dB,"Fix colour transfer, range and test masks. State structural similarity window or learned feature model if used"
+Depth,Mean of (|e| / reference depth) over positive reference depths,Declare scale and shift fitting. Pair with signed bias and invalid fraction
+Position,Root mean square of each coordinate error in meters,"Report datum and scale. For relative rotation R, angle in radians = arccos(clip((trace R − 1)/2, −1, 1))."
+Surface,"Mean nearest distance in each direction, averaged for unsquared Chamfer",State sampling. Maximum of directed maxima gives Hausdorff distance. Show quantiles
+Normal distance,Displacement dotted with a unit reference normal,"State normal support, projection radius and detection limit"
+Spread,"Normalized median absolute deviation (NMAD), 1.4826 times median absolute deviation about median e (Höhle and Höhle 2009)","Normal-consistency factor. Include mean e, SD, mean absolute error (MAE) and RMSE"
+Completeness,Valid / eligible and within limit / eligible,Include conditional fraction and failed scenes
+Spatial structure,Half the mean squared increment in a lag bin,"Report pair counts, direction and trend treatment"
+Calibration,Fraction of reference outcomes inside predicted intervals,Match target population and model reference uncertainty
+Scientific use,"Apply the same operator to product and reference, then difference","Report units, sign, support, propagated uncertainty and decision limits"

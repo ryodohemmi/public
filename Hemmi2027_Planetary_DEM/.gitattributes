@@ -1,0 +1,4 @@
+# Preserve archival bytes across checkouts on Windows and Unix.
+* -text
+*.docx binary
+*.pdf binary

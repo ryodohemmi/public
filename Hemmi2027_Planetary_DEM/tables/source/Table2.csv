@@ -1,0 +1,11 @@
+﻿Source and domain,Sampling or product,Detail or performance criterion,Population and evidence,Implication for reuse
+"Kirk et al. (2021), §5. Mars",3–5 image pixels per post,"Suggested stereo posting, likely oversampled",Tested stereo products against finer terrain,Retain width and dispersion together
+Bland et al. (2021a). Europa,SOCET SET and ASP,"Typical horizontal resolutions of 8–11 and 9–13 image pixels, respectively","Galileo stereo. RMS pixel scale for the first range, maximum for the second",Convert both to ground units before comparing
+"Kirk et al. (2022), pp. 1063–1064, Table 2. Moon","Stereo inputs at 4 m/pixel. Refinement at 16 m/pixel, incidence 76.9°",Resolution gains of 1.4 with albedo-corrected photoclinometry and 2.4 with shape from shading,16 m grid. RMS elevation difference rose from 0.356 to 0.452 m for shape from shading,Report both detail and height differences
+Barker et al. (2021). Lunar poles,Earlier 5 m LDEM,Data in about 10% of pixels,Near the south pole,Inspect footprint coverage
+"Bertone et al. (2026), Figure 1. South pole",LOLA LDEM,Gap-based resolution. Map adapted from Barker et al. (2023),Medians about 15–35 m in 13 candidate south polar landing regions,Inspect local gap geometry
+"Hemmi et al. (2025), Table 6. South pole",1 m grid,Signed DTM minus LOLA heights after alignment to LOLA,Six sites. Medians 0.043–0.259 m and SDs 1.691–10.046 m,Check reference reuse and tails
+Robinson (2009). Aristarchus,3.0 m posts,SOCET SET precision 1.8 m (interpreted as LE90),Elevation RMS 2.59 m against 21 LOLA tracks,No slope baseline specified
+Robinson (2009). Connecting Ridge,3.5 m posts,SOCET SET precision 3.41 m (interpreted as LE90),Elevation RMS 1.06 m against 27 LOLA tracks,Same limitation
+Al Asad et al. (2021). Bennu,75 cm model,3D accuracy <1 m at one standard deviation,Navigation requirement for 80% of surface,Check local facets
+Al Asad et al. (2021). Bennu,35 cm model,3D accuracy <0.75 m at one standard deviation,Navigation requirement for 80% of surface,Check gravity separately

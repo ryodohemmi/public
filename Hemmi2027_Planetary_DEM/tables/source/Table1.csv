@@ -1,0 +1,6 @@
+﻿Observations,Useful constraint,Potential ambiguity,Check and report
+Wide and narrow views,Connect local detail to the body,"Boresight, scale or timing mismatch",Identify cross-camera ties and test each camera separately
+Along-track lines,Repeated rays over long strips,Drift or periodic pointing error,Plot residuals against line time and across detectors
+Frame sequences,Convergent rays and repeat illumination,Motion during exposure or weak depth,"Give exposure footprint, view convergence and smear direction"
+Descent or traverse,Scale changes and lateral parallax,Drift and occlusion,Check loop closure where the path revisits terrain. Test a separately located landmark.
+Small-body imaging,"Limb, landmarks and local texture","Coupled spin, shape and pose",Reserve aspects and compare silhouettes and ranges

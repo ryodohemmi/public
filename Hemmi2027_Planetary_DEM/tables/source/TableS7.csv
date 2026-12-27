@@ -1,0 +1,9 @@
+﻿Record,"Aristarchus (Robinson 2009, NAC_DTM_ARISTARCH10)","Connecting Ridge (Robinson 2009, NAC_DTM_SHACKRDGE02)",Mars triplet (Kirk et al. 2021)
+R1 Product,"ARISTARCH10, 4 May 2020","SHACKRDGE02, 23 April 2024","Published HRSC triplet, full and eastern domains"
+R2 Stereo,"M1121550615 and M1121564813, L/R","M139797542 and M139811097, L/R",Stereo pair plus nadir view
+R3 Control,"LOLA tie, 21 tracks. Unused subset unknown",27 LOLA tracks. Version 2 replaces SHACKRDGE02 v.1 and SHACKRDGESM v.1. Holdout unknown.,No independent control split assumed
+R4 Terrain,SOCET SET NGATE v5.5,SOCET SET NGATE v5.5,USGS NGATE + AATE
+R5 Comparison,"Elevation RMS 2.59 m, includes reference error","RMS 1.06 m. Adjusted Site01 XYZI tracks. Mean X, Y, elevation offsets −2.88, −6.47, 0.73 m. We infer from the LROC procedure (Wagner et al. 2024, p. 7) that the final alignment was not applied. The README does not confirm this.",Smoothed HiRISE terrain. Comparison only
+R6 Scale,"3.0 m posts, SOCET SET precision 1.80 m (interpreted as LE90)","3.5 m posts, SOCET SET precision 3.41 m (interpreted as LE90)","Full 13.34, east 16.20 (ratio 1.21). Widths may be about 10% low."
+R7 Wall slope,P95 of absolute angle error ≤2° at 20 m. Undetermined without matched evidence.,Undetermined for the same use. Pair separation and baseline error unresolved.,Printed widths at 15 pass for full and fail for east. Full slope use undetermined.
+R8 Audit,Inspect the confidence map and retain the README date.,Inspect the confidence map and retain version history.,Check trimming sensitivity (Text S5) and local slope errors.

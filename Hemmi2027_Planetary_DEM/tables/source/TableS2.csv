@@ -1,0 +1,8 @@
+﻿Stage,Inspect,Keep or revisit
+Initial BA,"Plot signed measures by line, sample, image and position. Plot rejected measures separately.","Repair timing, detector mapping and network disconnects before adding freedom."
+Camera exchange,Match control projections and ray directions at the ends and middle of each strip.,"Resolve state version, image origin or duplicate transform if the two models disagree."
+Jitter candidate,"Keep the same development matches. Inspect correction amplitude, sampling and strip ends.","Compare pose histories, triangulation and signed terrain differences with and without refinement."
+Polar SfS,Blink orthophotos by solar azimuth and inspect maximum-illumination mosaics.,Separate moving shadows from fixed landmarks. Retain the reviewed masks and decisions.
+Indirect light,"Perturb source walls, reflectance and scattering order.",Flag relief that depends on unseen source terrain. Reserve geometric evidence.
+Terrain,Sweep smoothing width on a finer reference (Equation 5). Exclude cells where the widest kernel crosses an edge or data gap.,Report the widths near the minimum centered dispersion and retained terrain fractions. Check response separately (K04).
+Final review,Check the delivered version against untouched evidence at the intended baseline.,"If the result changes the model, retire the check as independent evidence for the next version."

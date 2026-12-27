@@ -1,0 +1,603 @@
+﻿profile,check_id,starting_role,condition
+P0,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P0,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P0,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P0,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P0,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P0,B01,consider only if triggered,Require when detector readout changes the time model.
+P0,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P0,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P0,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P0,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P0,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P0,C02,consider only if triggered,Require when residuals vary with detector line.
+P0,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P0,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P0,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P0,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P0,D02,consider only if triggered,Require when convergence varies over the target.
+P0,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P0,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P0,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P0,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P0,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P0,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P0,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P0,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P0,F01,consider only if triggered,Require when absolute pointing controls placement.
+P0,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P0,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P0,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P0,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P0,G01,minimum,Require when image correspondences determine view agreement.
+P0,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P0,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P0,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P0,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P0,H01,consider only if triggered,Require when a scattering law determines local relief.
+P0,H02,minimum,Require when shadow edges or illumination determine correspondence.
+P0,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P0,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P0,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P0,I01,consider only if triggered,Require when scale affects the result.
+P0,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P0,I03,consider only if triggered,Require when absolute placement is claimed.
+P0,I04,consider only if triggered,Require when the datum or body axes affect reported components.
+P0,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P0,J01,consider only if triggered,Require when a free transform could absorb the target quantity.
+P0,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P0,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P0,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P0,J05,consider only if triggered,Require when registration could remove real displacement.
+P0,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P0,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P0,K03,consider only if triggered,Require when site completeness is claimed.
+P0,K04,consider only if triggered,Require when resolution approaches a feature width or baseline.
+P0,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P0,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P0,L02,consider only if triggered,Require when scale may drift across long traverses.
+P0,L03,consider only if triggered,Require when directional covariance affects a difference.
+P0,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P0,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P0,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P0,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P0,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P0,M04,consider only if triggered,Require when an interval is used for a population decision.
+P0,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P0,N01,consider only if triggered,Require when a dimension or ratio is reported.
+P0,N02,consider only if triggered,Require when feature location or the base affects the result.
+P0,N03,consider only if triggered,Require when a gradient or roughness is inferred.
+P0,N04,consider only if triggered,Require when a difference between epochs is claimed.
+P0,N05,consider only if triggered,Require when gravity or another physical field enters the result.
+P0,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P0,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P0,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P0,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P0,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P0,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P0,ML02,consider only if triggered,Require when training history affects the intended domain.
+P0,ML03,consider only if triggered,Require when the new body differs from the training population.
+P0,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P0,ML05,consider only if triggered,Require when learned geometry combines views.
+P0,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P0,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P0,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P0,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P0,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P0,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.
+P1,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P1,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P1,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P1,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P1,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P1,B01,consider only if triggered,Require when detector readout changes the time model.
+P1,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P1,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P1,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P1,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P1,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P1,C02,consider only if triggered,Require when residuals vary with detector line.
+P1,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P1,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P1,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P1,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P1,D02,consider only if triggered,Require when convergence varies over the target.
+P1,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P1,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P1,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P1,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P1,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P1,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P1,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P1,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P1,F01,consider only if triggered,Require when absolute pointing controls placement.
+P1,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P1,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P1,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P1,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P1,G01,consider only if triggered,Require when image correspondences determine view agreement.
+P1,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P1,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P1,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P1,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P1,H01,consider only if triggered,Require when a scattering law determines local relief.
+P1,H02,consider only if triggered,Require when shadow edges or illumination determine correspondence.
+P1,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P1,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P1,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P1,I01,consider only if triggered,Require when scale affects the result.
+P1,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P1,I03,consider only if triggered,Require when absolute placement is claimed.
+P1,I04,consider only if triggered,Require when the datum or body axes affect reported components.
+P1,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P1,J01,minimum,Require when a free transform could absorb the target quantity.
+P1,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P1,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P1,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P1,J05,consider only if triggered,Require when registration could remove real displacement.
+P1,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P1,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P1,K03,consider only if triggered,Require when site completeness is claimed.
+P1,K04,consider only if triggered,Require when resolution approaches a feature width or baseline.
+P1,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P1,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P1,L02,consider only if triggered,Require when scale may drift across long traverses.
+P1,L03,consider only if triggered,Require when directional covariance affects a difference.
+P1,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P1,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P1,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P1,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P1,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P1,M04,consider only if triggered,Require when an interval is used for a population decision.
+P1,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P1,N01,minimum,Require when a dimension or ratio is reported.
+P1,N02,consider only if triggered,Require when feature location or the base affects the result.
+P1,N03,consider only if triggered,Require when a gradient or roughness is inferred.
+P1,N04,consider only if triggered,Require when a difference between epochs is claimed.
+P1,N05,consider only if triggered,Require when gravity or another physical field enters the result.
+P1,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P1,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P1,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P1,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P1,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P1,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P1,ML02,consider only if triggered,Require when training history affects the intended domain.
+P1,ML03,consider only if triggered,Require when the new body differs from the training population.
+P1,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P1,ML05,consider only if triggered,Require when learned geometry combines views.
+P1,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P1,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P1,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P1,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P1,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P1,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.
+P2,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P2,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P2,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P2,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P2,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P2,B01,consider only if triggered,Require when detector readout changes the time model.
+P2,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P2,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P2,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P2,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P2,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P2,C02,consider only if triggered,Require when residuals vary with detector line.
+P2,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P2,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P2,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P2,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P2,D02,consider only if triggered,Require when convergence varies over the target.
+P2,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P2,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P2,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P2,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P2,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P2,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P2,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P2,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P2,F01,consider only if triggered,Require when absolute pointing controls placement.
+P2,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P2,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P2,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P2,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P2,G01,consider only if triggered,Require when image correspondences determine view agreement.
+P2,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P2,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P2,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P2,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P2,H01,consider only if triggered,Require when a scattering law determines local relief.
+P2,H02,consider only if triggered,Require when shadow edges or illumination determine correspondence.
+P2,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P2,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P2,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P2,I01,minimum,Require when scale affects the result.
+P2,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P2,I03,consider only if triggered,Require when absolute placement is claimed.
+P2,I04,consider only if triggered,Require when the datum or body axes affect reported components.
+P2,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P2,J01,consider only if triggered,Require when a free transform could absorb the target quantity.
+P2,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P2,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P2,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P2,J05,consider only if triggered,Require when registration could remove real displacement.
+P2,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P2,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P2,K03,consider only if triggered,Require when site completeness is claimed.
+P2,K04,consider only if triggered,Require when resolution approaches a feature width or baseline.
+P2,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P2,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P2,L02,consider only if triggered,Require when scale may drift across long traverses.
+P2,L03,consider only if triggered,Require when directional covariance affects a difference.
+P2,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P2,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P2,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P2,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P2,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P2,M04,consider only if triggered,Require when an interval is used for a population decision.
+P2,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P2,N01,minimum,Require when a dimension or ratio is reported.
+P2,N02,minimum,Require when feature location or the base affects the result.
+P2,N03,consider only if triggered,Require when a gradient or roughness is inferred.
+P2,N04,consider only if triggered,Require when a difference between epochs is claimed.
+P2,N05,consider only if triggered,Require when gravity or another physical field enters the result.
+P2,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P2,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P2,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P2,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P2,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P2,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P2,ML02,consider only if triggered,Require when training history affects the intended domain.
+P2,ML03,consider only if triggered,Require when the new body differs from the training population.
+P2,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P2,ML05,consider only if triggered,Require when learned geometry combines views.
+P2,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P2,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P2,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P2,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P2,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P2,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.
+P3,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P3,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P3,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P3,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P3,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P3,B01,consider only if triggered,Require when detector readout changes the time model.
+P3,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P3,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P3,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P3,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P3,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P3,C02,consider only if triggered,Require when residuals vary with detector line.
+P3,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P3,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P3,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P3,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P3,D02,consider only if triggered,Require when convergence varies over the target.
+P3,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P3,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P3,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P3,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P3,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P3,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P3,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P3,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P3,F01,consider only if triggered,Require when absolute pointing controls placement.
+P3,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P3,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P3,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P3,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P3,G01,consider only if triggered,Require when image correspondences determine view agreement.
+P3,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P3,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P3,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P3,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P3,H01,consider only if triggered,Require when a scattering law determines local relief.
+P3,H02,consider only if triggered,Require when shadow edges or illumination determine correspondence.
+P3,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P3,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P3,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P3,I01,consider only if triggered,Require when scale affects the result.
+P3,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P3,I03,minimum,Require when absolute placement is claimed.
+P3,I04,minimum,Require when the datum or body axes affect reported components.
+P3,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P3,J01,consider only if triggered,Require when a free transform could absorb the target quantity.
+P3,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P3,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P3,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P3,J05,consider only if triggered,Require when registration could remove real displacement.
+P3,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P3,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P3,K03,consider only if triggered,Require when site completeness is claimed.
+P3,K04,consider only if triggered,Require when resolution approaches a feature width or baseline.
+P3,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P3,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P3,L02,consider only if triggered,Require when scale may drift across long traverses.
+P3,L03,consider only if triggered,Require when directional covariance affects a difference.
+P3,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P3,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P3,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P3,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P3,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P3,M04,consider only if triggered,Require when an interval is used for a population decision.
+P3,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P3,N01,consider only if triggered,Require when a dimension or ratio is reported.
+P3,N02,consider only if triggered,Require when feature location or the base affects the result.
+P3,N03,consider only if triggered,Require when a gradient or roughness is inferred.
+P3,N04,consider only if triggered,Require when a difference between epochs is claimed.
+P3,N05,consider only if triggered,Require when gravity or another physical field enters the result.
+P3,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P3,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P3,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P3,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P3,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P3,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P3,ML02,consider only if triggered,Require when training history affects the intended domain.
+P3,ML03,consider only if triggered,Require when the new body differs from the training population.
+P3,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P3,ML05,consider only if triggered,Require when learned geometry combines views.
+P3,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P3,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P3,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P3,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P3,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P3,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.
+P4,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P4,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P4,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P4,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P4,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P4,B01,consider only if triggered,Require when detector readout changes the time model.
+P4,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P4,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P4,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P4,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P4,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P4,C02,consider only if triggered,Require when residuals vary with detector line.
+P4,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P4,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P4,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P4,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P4,D02,consider only if triggered,Require when convergence varies over the target.
+P4,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P4,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P4,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P4,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P4,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P4,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P4,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P4,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P4,F01,consider only if triggered,Require when absolute pointing controls placement.
+P4,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P4,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P4,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P4,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P4,G01,consider only if triggered,Require when image correspondences determine view agreement.
+P4,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P4,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P4,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P4,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P4,H01,consider only if triggered,Require when a scattering law determines local relief.
+P4,H02,consider only if triggered,Require when shadow edges or illumination determine correspondence.
+P4,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P4,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P4,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P4,I01,consider only if triggered,Require when scale affects the result.
+P4,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P4,I03,consider only if triggered,Require when absolute placement is claimed.
+P4,I04,consider only if triggered,Require when the datum or body axes affect reported components.
+P4,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P4,J01,consider only if triggered,Require when a free transform could absorb the target quantity.
+P4,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P4,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P4,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P4,J05,consider only if triggered,Require when registration could remove real displacement.
+P4,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P4,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P4,K03,consider only if triggered,Require when site completeness is claimed.
+P4,K04,minimum,Require when resolution approaches a feature width or baseline.
+P4,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P4,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P4,L02,consider only if triggered,Require when scale may drift across long traverses.
+P4,L03,minimum,Require when directional covariance affects a difference.
+P4,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P4,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P4,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P4,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P4,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P4,M04,consider only if triggered,Require when an interval is used for a population decision.
+P4,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P4,N01,consider only if triggered,Require when a dimension or ratio is reported.
+P4,N02,consider only if triggered,Require when feature location or the base affects the result.
+P4,N03,minimum,Require when a gradient or roughness is inferred.
+P4,N04,consider only if triggered,Require when a difference between epochs is claimed.
+P4,N05,consider only if triggered,Require when gravity or another physical field enters the result.
+P4,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P4,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P4,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P4,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P4,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P4,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P4,ML02,consider only if triggered,Require when training history affects the intended domain.
+P4,ML03,consider only if triggered,Require when the new body differs from the training population.
+P4,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P4,ML05,consider only if triggered,Require when learned geometry combines views.
+P4,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P4,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P4,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P4,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P4,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P4,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.
+P5,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P5,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P5,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P5,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P5,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P5,B01,consider only if triggered,Require when detector readout changes the time model.
+P5,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P5,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P5,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P5,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P5,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P5,C02,consider only if triggered,Require when residuals vary with detector line.
+P5,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P5,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P5,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P5,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P5,D02,consider only if triggered,Require when convergence varies over the target.
+P5,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P5,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P5,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P5,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P5,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P5,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P5,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P5,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P5,F01,consider only if triggered,Require when absolute pointing controls placement.
+P5,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P5,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P5,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P5,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P5,G01,consider only if triggered,Require when image correspondences determine view agreement.
+P5,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P5,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P5,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P5,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P5,H01,consider only if triggered,Require when a scattering law determines local relief.
+P5,H02,consider only if triggered,Require when shadow edges or illumination determine correspondence.
+P5,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P5,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P5,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P5,I01,consider only if triggered,Require when scale affects the result.
+P5,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P5,I03,consider only if triggered,Require when absolute placement is claimed.
+P5,I04,consider only if triggered,Require when the datum or body axes affect reported components.
+P5,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P5,J01,consider only if triggered,Require when a free transform could absorb the target quantity.
+P5,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P5,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P5,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P5,J05,minimum,Require when registration could remove real displacement.
+P5,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P5,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P5,K03,consider only if triggered,Require when site completeness is claimed.
+P5,K04,consider only if triggered,Require when resolution approaches a feature width or baseline.
+P5,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P5,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P5,L02,consider only if triggered,Require when scale may drift across long traverses.
+P5,L03,consider only if triggered,Require when directional covariance affects a difference.
+P5,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P5,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P5,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P5,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P5,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P5,M04,consider only if triggered,Require when an interval is used for a population decision.
+P5,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P5,N01,consider only if triggered,Require when a dimension or ratio is reported.
+P5,N02,consider only if triggered,Require when feature location or the base affects the result.
+P5,N03,consider only if triggered,Require when a gradient or roughness is inferred.
+P5,N04,minimum,Require when a difference between epochs is claimed.
+P5,N05,consider only if triggered,Require when gravity or another physical field enters the result.
+P5,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P5,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P5,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P5,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P5,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P5,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P5,ML02,consider only if triggered,Require when training history affects the intended domain.
+P5,ML03,consider only if triggered,Require when the new body differs from the training population.
+P5,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P5,ML05,consider only if triggered,Require when learned geometry combines views.
+P5,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P5,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P5,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P5,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P5,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P5,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.
+P6,A01,minimum,"Required for every use. Write the operator and sign, then identify its unit."
+P6,A02,minimum,Required for every use. Draw the valid polygon and record acquisition epochs.
+P6,A03,minimum,"Required for every use. Specify weights at the footprint, endpoints or facets."
+P6,A04,minimum,"Required for every use. Declare the bound, direction and handling of a straddling interval."
+P6,A05,consider only if triggered,Require when missed events or false positives have asymmetric cost.
+P6,B01,consider only if triggered,Require when detector readout changes the time model.
+P6,B02,consider only if triggered,Require when optical transfer limits separable relief.
+P6,B03,consider only if triggered,Require when dark terrain approaches the sensor floor.
+P6,B04,consider only if triggered,Require when timing drift could move a ray beyond tolerance.
+P6,B05,consider only if triggered,Require when calibration epochs span thermal changes.
+P6,C01,consider only if triggered,Require when exposure motion broadens a target edge.
+P6,C02,consider only if triggered,Require when residuals vary with detector line.
+P6,C03,consider only if triggered,Require when quantization could displace a matched feature.
+P6,C04,consider only if triggered,Require when saturated or absent samples intersect the target.
+P6,C05,consider only if triggered,Require when cropping changes the ray origin or scale.
+P6,D01,consider only if triggered,Require when incidence varies appreciably across the feature.
+P6,D02,consider only if triggered,Require when convergence varies over the target.
+P6,D03,consider only if triggered,Require when masking can remove an essential stereo partner.
+P6,D04,consider only if triggered,Require when occlusion could hide the inferred boundary.
+P6,D05,consider only if triggered,Require when bearing-only geometry leaves weak directions.
+P6,E01,consider only if triggered,Require when camera approximations vary with elevation.
+P6,E02,consider only if triggered,Require when interior parameters are estimated or transferred.
+P6,E03,consider only if triggered,Require when a radial distortion field could deform relief.
+P6,E04,consider only if triggered,Require when self-calibration may absorb a surface trend.
+P6,E05,consider only if triggered,Require when sessions differ in focus or camera state.
+P6,F01,consider only if triggered,Require when absolute pointing controls placement.
+P6,F02,consider only if triggered,Require when time or mounting uncertainty shifts the footprint.
+P6,F03,consider only if triggered,Require when automated matching or culling selects network support.
+P6,F04,consider only if triggered,Require when pose priors may leave an unconstrained mode.
+P6,F05,consider only if triggered,Require when scan offsets could imitate topography.
+P6,G01,consider only if triggered,Require when image correspondences determine view agreement.
+P6,G02,consider only if triggered,Require when rays are intersected to estimate depth.
+P6,G03,consider only if triggered,Require when redundant views offer independent range predictions.
+P6,G04,consider only if triggered,Require when weak texture could be confused with occlusion.
+P6,G05,consider only if triggered,Require when rejection changes completeness or tail risk.
+P6,H01,consider only if triggered,Require when a scattering law determines local relief.
+P6,H02,consider only if triggered,Require when shadow edges or illumination determine correspondence.
+P6,H03,consider only if triggered,Require when albedo and local normals are jointly ambiguous.
+P6,H04,consider only if triggered,Require when glints contaminate a radiometric fit.
+P6,H05,consider only if triggered,Require when a prior or temporal constraint fills weakly seen relief.
+P6,I01,consider only if triggered,Require when scale affects the result.
+P6,I02,consider only if triggered,Require when control weights or distribution anchor the solution.
+P6,I03,consider only if triggered,Require when absolute placement is claimed.
+P6,I04,consider only if triggered,Require when the datum or body axes affect reported components.
+P6,I05,consider only if triggered,Require when a fitted scale or orientation enters a derivative.
+P6,J01,consider only if triggered,Require when a free transform could absorb the target quantity.
+P6,J02,consider only if triggered,Require when a registration depends on approximate starting pose.
+P6,J03,consider only if triggered,Require when the same region might be used for fitting and scoring.
+P6,J04,consider only if triggered,Require when alignment is allowed before comparison.
+P6,J05,consider only if triggered,Require when registration could remove real displacement.
+P6,K01,consider only if triggered,Require when multiple intersections occur on a ray.
+P6,K02,consider only if triggered,Require when interpolation or tessellation modifies relief.
+P6,K03,consider only if triggered,Require when site completeness is claimed.
+P6,K04,consider only if triggered,Require when resolution approaches a feature width or baseline.
+P6,K05,consider only if triggered,Require when a measured boundary touches filled data.
+P6,L01,consider only if triggered,Require when a coherent signed displacement could pass a global RMS.
+P6,L02,consider only if triggered,Require when scale may drift across long traverses.
+P6,L03,consider only if triggered,Require when directional covariance affects a difference.
+P6,L04,consider only if triggered,Require when a feature crosses a mosaic seam.
+P6,L05,consider only if triggered,Require when extreme slopes or outliers control risk.
+P6,M01,minimum,"Required for every use. Trace each reference unit by ID through control, training, tuning and evaluation."
+P6,M02,consider only if triggered,Require when reference precision competes with the tolerance.
+P6,M03,consider only if triggered,Require when a signed bias can hide in reported dispersion.
+P6,M04,consider only if triggered,Require when an interval is used for a population decision.
+P6,M05,minimum,Required for every use. Compare the specified statistic and its interval with the declared limit.
+P6,N01,consider only if triggered,Require when a dimension or ratio is reported.
+P6,N02,consider only if triggered,Require when feature location or the base affects the result.
+P6,N03,consider only if triggered,Require when a gradient or roughness is inferred.
+P6,N04,consider only if triggered,Require when a difference between epochs is claimed.
+P6,N05,minimum,Require when gravity or another physical field enters the result.
+P6,O01,minimum,"Required for every use. Record product identifier, version, hashes where available and access rights."
+P6,O02,consider only if triggered,Require when settings influence reconstruction or scoring.
+P6,O03,consider only if triggered,Require when stochastic stages can affect acceptance.
+P6,O04,consider only if triggered,Require when reserved and training populations need traceability.
+P6,O05,consider only if triggered,Require when failed candidates might be omitted from a comparison.
+P6,ML01,consider only if triggered,Require when a model predicts relative or metric geometry.
+P6,ML02,consider only if triggered,Require when training history affects the intended domain.
+P6,ML03,consider only if triggered,Require when the new body differs from the training population.
+P6,ML04,consider only if triggered,Require when inferred surfaces extend outside observed rays.
+P6,ML05,consider only if triggered,Require when learned geometry combines views.
+P6,ML06,consider only if triggered,Require when an appearance score is offered for geometric quality.
+P6,ML07,consider only if triggered,Require when a field or splat representation is converted to a surface.
+P6,ML08,consider only if triggered,Require when confidence controls masking or selection.
+P6,ML09,consider only if triggered,Require when training and evaluation regions might overlap.
+P6,ML10,consider only if triggered,Require when seed sensitivity affects selection.
+P6,ML11,consider only if triggered,Require when performance is attributed to an algorithm comparison.

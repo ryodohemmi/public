@@ -1,0 +1,7 @@
+﻿Comparison retained,Rim position,Depth,Depth to diameter,Wall slope,Depth change
+Two rim heights alone,Open,Open,Open,Open,Open
+Rim and floor heights alone,Open,Yes,Conditional on diameter,Open,Open
+Independent profile locating rims and floor,Yes,Yes,Conditional on diameter,Conditional on both endpoints,Open
+Best filter width and RMS against finer terrain,Open,Open,Open,Open,Open
+Same-epoch repeat differences with shared bias,Open,Open,Open,Open,Open
+Rim and floor heights at both epochs,Open,Yes,Conditional on diameter,Open,Yes

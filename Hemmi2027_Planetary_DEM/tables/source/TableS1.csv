@@ -1,0 +1,23 @@
+Code,Field,Definition and reporting convention
+01,Images,"Input and used cubes, sensors and shared observation groups. List excluded IDs separately."
+02,Control points,Distinct active network points. Include free ties in this total and give fixed and ignored counts separately.
+03,Constrained control points (GCPs),"Adjustable points with external ground-control priors. Identify source, constrained components and correlations. Count partially controlled points once."
+04,Free tie points,Include free ties with global weights. Separate radius-only ties without external control. Report track lengths and strip coverage.
+05,Total measures,"Point–image measurements. Split accepted, rejected and ignored entries with network version."
+06,Total observations,"Scalar observations as counted by the solver. Identify accepted image components, other sensors and treatment of priors."
+07,Rejected observations,Count and denominator by stage and unit. Report screening before iteration separately.
+08,Constrained point parameters,"Weighted coordinates by point class and component, including global weights on free ties. Preserve native classifications separately."
+09,Constrained image parameters,"Scalar priors by position, attitude, derivatives and other solved terms. Identify shared parameters."
+10,Unknowns,"Active scalar unknowns. Break down by points, cameras, body and other blocks. Distinguish fixed quantities."
+11,Degrees of freedom,"Report solver value and accounting, including priors, rejected data and datum constraints."
+12,Iterations,"Per pass, with convergence flag, stopping variable, threshold and limit."
+13,Sigma0,"Unit-weight standard deviation, dimensionless for normalized residuals. Supply weights and robust loss."
+14,RMS image-plane residual (total),"Pixels. Identify total vector RMS or per-component RMS, population and rejection stage. Also give sample and line separately."
+15,RMS horizontal GCP coordinate correction,Meters. RMS of local horizontal displacement from the prior. Both tangent components controlled. Give the signed mean of each component in a common frame or by region in specified local frames.
+16,RMS vertical GCP coordinate correction,Meters. RMS of the signed up component of displacement from the prior. Also give its mean. Vertical control required.
+17,RMS horizontal propagated GCP uncertainty,Meters. Root mean square of local horizontal standard uncertainties defined below. Both tangent components controlled.
+18,RMS vertical propagated GCP uncertainty,Meters. Root mean square of local up standard uncertainties. Vertical control required.
+19,Maximum horizontal propagated GCP uncertainty,"Meters. Largest horizontal standard uncertainty, point ID and position. Both tangent components controlled."
+20,Maximum vertical propagated GCP uncertainty,"Meters. Largest up standard uncertainty, point ID and position. Vertical control required."
+21,Independent checks,"Number, source, spatial coverage, component, uncertainty, bias and dispersion. If none were reserved, state this and limit the placement claim."
+22,Covariance scaling,"For entries 17–20 give the covariance multiplier, solver version and run. Distinguish posterior σ̂₀², unscaled and other or unknown conventions."

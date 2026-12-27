@@ -1,0 +1,23 @@
+﻿Query,Crossref bibliographic terms
+F1,photogrammetry validation framework independent checkpoints reporting guidelines
+F2,3D reconstruction reporting guidelines geometric reliability benchmark
+F3,scientific fitness for purpose photogrammetry uncertainty propagation derived quantities
+F4,photogrammetry camera calibration rolling shutter network design
+F5,registration bias similarity alignment 3D reconstruction accuracy
+F6,planetary stereo DTM effective resolution photoclinometry
+F7,neural reconstruction domain shift geometric accuracy benchmark calibration
+F8,3D Gaussian splatting surface extraction remote sensing geometric reliability review
+F9,measurement readiness image based 3D reconstruction uncertainty
+F10,DEM error covariance slope spatial autocorrelation
+P1,planetary topographic mapping digital terrain models review photogrammetry uncertainties quality validation planetary stereo
+P2,LROC NAC DTM accuracy LOLA profile alignment lunar stereo uncertainty shape from shading lunar south pole
+P3,Mars HRSC HiRISE DTM MOLA co-registration photogrammetry vertical accuracy SOCET GXP stereo
+P4,small body shape model accuracy validation stereophotoclinometry structure from motion Ryugu Bennu laser altimetry
+P5,planetary image motion deblurring camera smear jitter linescan HiRISE LROC reconstruction
+P6,Mars rover photogrammetry localization orbital imagery terrain mapping stereo structure from motion Jezero
+P7,Ingenuity Mars helicopter photogrammetry localization navigation flight surface three dimensional terrain
+P8,planetary lander lunar descent camera photogrammetric mapping localization surface terrain Chang'e
+P9,planetary terrain reconstruction learned neural photometric stereo NeRF lunar DEM accuracy
+P10,asteroid surface slope uncertainty spatial scale gravity Bennu Phobos resolution
+P11,planetary photogrammetry camera geometric calibration line scan bundle adjustment narrow angle cameras framing spacecraft
+P12,lunar digital terrain models comparison south pole uncertainty validation review 2025 2026

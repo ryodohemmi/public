@@ -1,0 +1,29 @@
+Planetary terrain release records
+Copyright 2026 Ryodo Hemmi
+
+Original code by Ryodo Hemmi, including the assessment, test and plotting
+scripts, is licensed under the Apache License, Version 2.0. You may obtain
+a copy at https://www.apache.org/licenses/LICENSE-2.0 or in
+LICENSES/Apache-2.0.txt. Unless required by applicable law or agreed to in
+writing, software distributed under the License is distributed on an
+"AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
+express or implied. See the License for the specific language governing
+permissions and limitations under the License.
+
+Original documentation, forms and other non-code materials by Ryodo Hemmi
+are licensed under Creative Commons Attribution 4.0 International.
+See https://creativecommons.org/licenses/by/4.0/ and LICENSES/CC-BY-4.0.txt.
+Credit Ryodo Hemmi, identify the material, link to the license and indicate
+changes. Retain the source attribution for each example.
+
+These licenses apply only to rights held by the author. Third-party
+materials, including source records and transcribed content, remain
+subject to their respective terms. No additional rights are granted in
+those materials. Consult the cited sources before redistribution.
+
+Directory scope
+This notice governs this package within the parent repository. The Python
+files (*.py) are the original code. Other original content, including
+the schemas and fixtures, is covered by CC BY 4.0. These grants apply to
+different materials. Neither grant replaces the source terms described
+in THIRD_PARTY.md. The unmodified legal texts retain their own notices.

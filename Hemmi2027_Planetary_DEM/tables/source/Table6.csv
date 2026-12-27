@@ -1,0 +1,12 @@
+﻿Treatment,Precedent or constraint,What can the evidence decide?
+Adopt,"Corseaux et al. (2025) and Heipke et al. (2007, pp. 2174, 2178 (Table 3) and 2180)",Reuse can be identified. Its effect depends on the quantity tested.
+Adopt,James et al. (2019),Separate control from check points. Assess quality with independent observations or a split test.
+Adopt,"American Society for Photogrammetry and Remote Sensing (2024, §§7.13, 7.16 and Addendum III, N.2–N.4)",Reserve independent checkpoints. Distinguish tested from produced accuracy.
+Adapt by analogy,"American Society for Photogrammetry and Remote Sensing (2024, §7.7 and C.8)","Outline low-confidence terrain, including deep shadows."
+Adopt,"Kirk et al. (2008), Golombek et al. (2017) and Fergason et al. (2017)",State the baseline of each slope criterion.
+Adopt,Kirk et al. (2021) and Joint Committee for Guides in Metrology (2012a),The published width can be screened directly. A local slope error requires a separate test.
+Adapt to geometry,"Acton et al. (2018), Mazarico et al. (2018) and the Lunar Spatial Data Infrastructure Data Checklist","Without surveyed checkpoints, distinguish the trajectory prior from evidence of local placement."
+Adapt to laser coverage,"Heipke et al. (2007), Rosiek (2013) and Raymond et al. (2011)","Map gaps and specify which tracks set the datum. If no laser flew, name shared image constraints."
+Adapt to acquisition,McEwen et al. (2007),Distinguish binning and quantization from lossless coding.
+Adapt to learning,"Fan et al. (2026, Table 4)","Trace reuse across supervision, alignment and evaluation."
+Proposed here,R5–R7 for each measurement,Shared control can reveal excessive disagreement. Test which changes would escape comparison yet alter the measurement (Section 6.2 and Online Resource 1: Text S6).

@@ -1,0 +1,6 @@
+﻿step,report,minimum_to_disclose,record_or_link,missing_evidence_or_limit
+1,Source and footprint,"Product ID and version, frame, height datum, grid origin and spacing, study area, epoch and valid coverage.",,
+2,Usable support,"Show masks and retained area / study area. LDEM: track gaps, interpolation and track offsets. NAC DTM: lighting, weak stereo matches, editing and seams or stripes. Give overlap after exclusions.",,
+3,Scale,"Local effective resolution, method and terrain class for each input, or unknown. Identify a defensible common support. A common grid alone is insufficient.",,
+4,Derivative,"Applied alignment, grid, smoothing and resampling, operator, baseline or window in meters, direction, units, edge and missing-cell handling.",,
+5,Robustness and limits,"Compare baseline and mask alternatives on common terrain. Report change in magnitude, units and interpretation. State shared control, independent evidence and any unresolved claim.",,

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+figures/final/
+framework/build/
+figures/source/Europa.csv
+tables/source/TableS8.csv
+*.local.csv
+~$*

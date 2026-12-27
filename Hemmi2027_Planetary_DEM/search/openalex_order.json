@@ -1,0 +1,24 @@
+[
+  {
+    "file": "forward.oa",
+    "sha256": "9d5783ff5f4208434924bfa2c2875e064028ecc68037d91730e38c07a59d3982",
+    "mtime_jst": "2026-12-15T00:05:08.453658+09:00",
+    "request": "/works?filter=referenced_works:W2939006302&per_page=50",
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "page": 1,
+    "returned": 50,
+    "ranks_and_work_ids_match": true
+  },
+  {
+    "file": "forward2.oa",
+    "sha256": "49740280a429c4e843cd2aaf76c7ff445cb8b82fb7fd743d536395c165bff481",
+    "mtime_jst": "2026-12-15T00:05:09.731649+09:00",
+    "request": "/works?filter=referenced_works:W7202096610&per_page=50",
+    "order": "most cited (age-adjusted) first",
+    "order_default": true,
+    "page": 1,
+    "returned": 4,
+    "ranks_and_work_ids_match": true
+  }
+]

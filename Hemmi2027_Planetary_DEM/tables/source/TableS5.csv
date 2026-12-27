@@ -1,0 +1,20 @@
+﻿Experiment,Check,Feature to record,Extension
+"1. Mars pair, full site",P4 M05,15.99 exceeds 15 (Table 3),Use not supported under this limit
+"1. Mars triplet, full site",P4 M05,Printed 13.34 passes (their Table 3). The 14.2–15.2 sensitivity range crosses 15.,Slope use undetermined
+"1. Same triplet, smooth east",P4 M05,Printed 16.20 exceeds 15 (Table 2),Use not supported. Local error unknown
+2. Europa control,P3 I03,Network geometry and coordinate convention,Independent landmarks in the same frame
+3. Polar NAC,P2 N01,Alignment shares altimetry,Depth away from tracks
+4. Polar shading,P2 H02,Illumination and shadow masks affect registration,Absolute depth at a rim
+5. ShadowCam shading (Jia et al. 2024),P2 H01,Initial topography uses LOLA,Depth under a different distribution of illumination
+6. Phobos SRC,P3 C01,Radiometric fit under the kernel,Landmark coordinates
+7. Jezero traces,P4 A01,Requires geological identification,Dip of a particular bed
+8. Phobos slope,P6 N05,Gravity recomputed after smoothing,Local slope under alternative shapes and gravity models
+9. Bennu shape,P2 A04,A requirement is distinct from an achieved error,Test a specified local distance tolerance
+10. ETH3D point maps,P3 J01,"Ten frames, Umeyama alignment and valid mask",Raw absolute position
+11. DTU implicit surface,P1 ML09,Record mask supervision and background treatment. Check for overlap if training and test regions may coincide.,Tolerance on a ratio of edge lengths
+12. Satellite heights,P3 M01,Record whether sparse points from bundle adjustment supplied depth supervision,Transfer between epochs
+13. Lunar shading,P3 J03,Each terrain aligned to laser data,Original absolute placement
+14. DFC tiles,P3 K03,"Input counts differ, multi-date imagery",Joint errors across a roof
+15. Open scenes,P2 M01,Initialization may include generated information,Clearance in completed regions
+16. Lunar south pole,P2 N01,Heights after fitting to LOLA,Independent rim and floor samples
+17. ShadowCam craters,P2 N01 K04,ShadowCam vs. LDEM 87S at 150–400 m,Scale response and completeness at 60–90 m

@@ -1,0 +1,8 @@
+﻿profile,example,evidence,limitation,starting_checks,minimum_anchor
+P0 Appearance,Predict another view,Reserved radiance under stated illumination,Range and surface shape,H02 G01,H02 G01
+P1 Relative shape,Depth to diameter ratio,Consistent boundary and relative geometry,Scale and placement,N01 J01,N01 J01
+P2 Metric geometry,"Diameter, depth or volume","Scale, reference surface and boundaries",Absolute position,I01 N01 N02,I01 N01 N02
+P3 Position,Geolocate a rim,Independent coordinates and frozen transform,Local derivative accuracy,I03 I04,I03 I04
+P4 Derivatives,Wall slope,"Response by terrain, slope baseline, masks and covariance",Local slope error after a width test,N03 L03 K04,N03 L03 K04
+P5 Change,Deposit thickness,"Stable tie, cross-epoch uncertainty",Unseen change in control,N04 J05,N04 J05
+P6 Physical input,Effective slope,"Coupled shape, spin and gravity tests",Material behavior,N05,N05

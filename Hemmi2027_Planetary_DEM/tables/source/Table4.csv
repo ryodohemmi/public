@@ -1,0 +1,8 @@
+﻿Profile,Example,Evidence to examine,What remains open,Starting checks
+P0 Appearance,Predict another view,Reserved radiance under stated illumination,Range and surface shape,"H02 lighting and cast shadows, G01 matches on reserved features"
+P1 Relative shape,Depth to diameter ratio,Consistent boundary and relative geometry,Scale and placement,"N01 test length ratios, J01 invariance under allowed transformations"
+P2 Metric geometry,"Diameter, depth or volume","Scale, reference surface and boundaries",Absolute position,"I01 verify metric scale, N01 test measured dimensions, N02 vary defining features or base"
+P3 Position,Geolocate a rim,Independent coordinates and frozen transform,Local derivative accuracy,"I03 independent positions and epoch, I04 verify vertical and axes"
+P4 Derivatives,Wall slope,"Response by terrain, slope baseline, masks and covariance",Local slope error after a width test,"N03 derivatives at matched support, L03 compare directional variograms, K04 response at target scale"
+P5 Change,Deposit thickness,"Stable tie, cross-epoch uncertainty",Unseen change in control,"N04 errors across epochs, J05 recover injected displacement"
+P6 Physical input,Effective slope,"Coupled shape, spin and gravity tests",Material behavior,N05 jointly perturb physical inputs

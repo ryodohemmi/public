@@ -1,0 +1,18 @@
+﻿Study,Location,Reference,Reported finding
+1. Kirk et al. (2021),"Tables 2–3, Figure 7, p. 29",Finer HiRISE stereo DTM,Width varies with terrain. Slope bias is a separate comparison.
+2. Bland et al. (2021),"Table 1, §2.2",Image measures,0.17 px in two networks
+3. Hemmi et al. (2025),"Tables 3, 6 and Figure 5",LOLA after control,Height medians by site
+4. Bertone et al. (2026),"Figs. 1, 5",Mosaics and laser coverage,Manual inspection of ghost features
+5. Jia et al. (2024),Figure 6,LOLA DEM and shots,Two profile comparisons
+6. Hemmi and Kikuchi (2025),Table 1,Reblurred restoration,Maximum reblur PSNR 31.69 dB across 14 images (h7926_0011_sr3)
+7. Kanine et al. (2026),"Plain Language Summary, Table 1 and Section 4.2",Rover perspectives,Trace identity can differ from bedding
+8. Hemmi and Kikuchi (2026),Abstract and Table on PDF p. 9,Native and smoothed models,Upper tail changes with scale
+9. Al Asad et al. (2021),"PDF pp. 3 and 11, 1σ and coverage",Mission requirements,Image and geometry limits differ
+10. Wang et al. (2025),Author MS Table 3 and §4.3,Aligned ETH3D points,Point head after alignment
+11. Wang et al. (2021),"Table 1, PDF p. 8",DTU reference,Chamfer distances differed between training settings with and without mask supervision.
+12. Marí et al. (2022),"Author MS p. 8, Table 2, rows 4 and 7",Laser surface and test images,Comparable scenes with and without depth supervision
+13. Alexandrov and Beyer (2018),"§5.4, p. 662, Figure 4",Laser altimetry after fitting,Absolute differences average 2.06 m after refinement
+14. Zhang et al. (2026),"§4.2, Tables 6–7, pp. 10–11",DFC surface comparison,RMSE and Comp1.0 by tile
+15. Gong et al. (2026),"§§4.4–4.5, Tables 6–9, pp. 14–18",Mill 19 and UrbanScene3D comparisons,View and point-cloud metrics
+16. Rosiek (2013),"PDF pp. 6 and 13–16, Figures 17–20",LOLA DEM after control,Track offsets or spacecraft motion
+17. Sonke et al. (2026),Table 3 and Figure 8,ShadowCam and LOLA LDEM 87S,Matched diameters exclude the smallest bin

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite the archived version or commit used and credit the underlying studies as listed in THIRD_PARTY.md."
+type: software
+title: "Planetary terrain release records and measurement checks"
+version: "v1.0.0"
+authors:
+  - family-names: Hemmi
+    given-names: Ryodo
+    affiliation: "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency"
+    orcid: "https://orcid.org/0000-0002-9638-6926"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - planetary photogrammetry
+  - digital elevation models
+  - uncertainty
+  - topography

@@ -1,0 +1,6 @@
+﻿Study and terrain,Reference,Role in production,What the study tested,What remains open
+Heipke et al. (2007). Mars HRSC,MOLA tracks and grid,"Control and, for some products, further fitting",Height differences across processing methods,Independent accuracy where control was reused
+Kirk et al. (2021). Jezero HRSC,Finer HiRISE terrain,Comparison after registration,Best smoothing width and vertical disagreement by terrain,Slope error at a particular baseline and site
+Lunar pole (Barker et al. 2023; Barker et al. 2021),LOLA spots and tracks,Adjusted tracks supply elevations,Uncertainty and the size of gaps in laser sampling,Relief within gaps in the gridded surface
+Mauceri et al. (2025). Haworth,LOLA terrain,Prior for adjustment of the NAC model,Local agreement of the two maps,Height bias shared by the maps
+Qian et al. (2025a) and Jia et al. (2026). Lunar shadows,LOLA heights,LOLA terrain initializes refinement,Differences from laser heights on selected points or profiles,Accuracy of new relief between tracks

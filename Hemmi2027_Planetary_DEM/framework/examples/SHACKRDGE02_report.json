@@ -1,0 +1,39 @@
+[
+  {
+    "assessment_id": "SHACKRDGE02_report",
+    "product_id": "SHACKRDGE02",
+    "measurand_id": "posting",
+    "profile": "P2",
+    "check_id": "A01",
+    "criticality": "required",
+    "applicability": "applicable",
+    "applicability_reason_code": "",
+    "applicability_reason": "",
+    "reporting_status": "reported",
+    "verification_status": "not_evaluated",
+    "evidence_type": [
+      "metadata"
+    ],
+    "evidence_ref": "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/SDP/NAC_DTM/SHACKRDGE02/NAC_DTM_SHACKRDGE02_README.TXT",
+    "independence": "no independent slope identified",
+    "evaluation_scope": "README grid spacing",
+    "metric": "posting",
+    "value": "3.5",
+    "unit": "m",
+    "threshold": "",
+    "uncertainty": "",
+    "lower": "",
+    "upper": "",
+    "operator": "none",
+    "decision_rule": "Evidence inventory only",
+    "notes": "posting Version 2 replaces SHACKRDGE02 v.1 and SHACKRDGESM v.1. Adjusted Site01 XYZI tracks, mean X/Y/elevation offsets -2.88/-6.47/0.73 m. We infer from the LROC procedure (Wagner et al., 2024, p. 7) that the final alignment was not applied. The README does not confirm this.",
+    "next_check": "Use a separate assessment for performance.",
+    "assessor": "Review illustration",
+    "date": "2026-12-15",
+    "approver": "",
+    "approval_date": "",
+    "framework_version": "v09",
+    "version": "v2-2024-04-23",
+    "contradiction": "none"
+  }
+]

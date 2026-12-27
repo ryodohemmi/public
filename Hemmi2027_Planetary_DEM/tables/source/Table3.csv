@@ -1,0 +1,9 @@
+﻿Record,Supply with the release,Reuse question
+R1 Product,"Persistent ID, version, units, extent, epoch, frame, height convention, grid registration or mesh",Can I locate the same surface element?
+R2 Acquisition,"Image IDs, exposure, line timing, illumination and view maps, calibration, orbit and attitude kernel sources and versions",Which rays and shadows constrain it?
+R3 Adjustment,"Camera solution, control network, residual and rejection maps, known freedoms, pose prior uncertainties and dependence",What could move without changing the fit?
+R4 Surface,"Matching or inversion settings, initial terrain, point density and distribution, gridding method, search radius, weights, edits, gap filling and validity masks",Which samples or priors constrain each height?
+R5 Reference,"Source, version, footprints, processing lineage and split IDs for each reference role",What is independent of the solution?
+R6 Scale,"Posting, effective response and precision together, filter sweep or reason unavailable, individual or ensemble uncertainty",Which features are resolved at the intended support?
+R7 Application,"Operator, baseline, domain, uncertainty, tolerance and evidence for each use",Which measurements have actually been tested?
+R8 Revision,"Issues, changed inputs, affected areas, transforms, reproducibility files and checksums",Can a later user reproduce or revise the judgment?

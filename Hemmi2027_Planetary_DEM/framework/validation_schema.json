@@ -1,0 +1,293 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "assessment_id": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "product_id": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "version": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "measurand_id": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "profile": {
+        "enum": [
+          "P0",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6"
+        ]
+      },
+      "check_id": {
+        "enum": [
+          "A01",
+          "A02",
+          "A03",
+          "A04",
+          "A05",
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "E01",
+          "E02",
+          "E03",
+          "E04",
+          "E05",
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "H01",
+          "H02",
+          "H03",
+          "H04",
+          "H05",
+          "I01",
+          "I02",
+          "I03",
+          "I04",
+          "I05",
+          "J01",
+          "J02",
+          "J03",
+          "J04",
+          "J05",
+          "K01",
+          "K02",
+          "K03",
+          "K04",
+          "K05",
+          "L01",
+          "L02",
+          "L03",
+          "L04",
+          "L05",
+          "M01",
+          "M02",
+          "M03",
+          "M04",
+          "M05",
+          "ML01",
+          "ML02",
+          "ML03",
+          "ML04",
+          "ML05",
+          "ML06",
+          "ML07",
+          "ML08",
+          "ML09",
+          "ML10",
+          "ML11",
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "O01",
+          "O02",
+          "O03",
+          "O04",
+          "O05"
+        ]
+      },
+      "criticality": {
+        "enum": [
+          "required",
+          "recommended"
+        ]
+      },
+      "applicability": {
+        "enum": [
+          "applicable",
+          "not_applicable",
+          "undetermined"
+        ]
+      },
+      "applicability_reason_code": {
+        "enum": [
+          "",
+          "quantity_absent",
+          "method_not_used",
+          "other"
+        ]
+      },
+      "applicability_reason": {
+        "type": "string"
+      },
+      "reporting_status": {
+        "enum": [
+          "reported",
+          "partial",
+          "not_reported",
+          "not_accessible"
+        ]
+      },
+      "verification_status": {
+        "enum": [
+          "pass",
+          "fail",
+          "fail_by_construction",
+          "inconclusive",
+          "not_evaluated",
+          "not_applicable"
+        ]
+      },
+      "evidence_type": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "metadata",
+            "theory",
+            "internal_consistency",
+            "held_out_observation",
+            "independent_reference",
+            "sensitivity",
+            "repeatability",
+            "other"
+          ]
+        }
+      },
+      "evidence_ref": {
+        "type": "string"
+      },
+      "independence": {
+        "type": "string"
+      },
+      "evaluation_scope": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "metric": {
+        "type": "string"
+      },
+      "value": {
+        "type": "string"
+      },
+      "unit": {
+        "type": "string"
+      },
+      "threshold": {
+        "type": "string"
+      },
+      "uncertainty": {
+        "type": "string"
+      },
+      "lower": {
+        "type": "string"
+      },
+      "upper": {
+        "type": "string"
+      },
+      "operator": {
+        "enum": [
+          "le",
+          "ge",
+          "categorical",
+          "none"
+        ]
+      },
+      "decision_rule": {
+        "type": "string"
+      },
+      "notes": {
+        "type": "string"
+      },
+      "next_check": {
+        "type": "string"
+      },
+      "assessor": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "date": {
+        "type": "string",
+        "format": "date"
+      },
+      "approver": {
+        "type": "string"
+      },
+      "approval_date": {
+        "type": "string"
+      },
+      "framework_version": {
+        "const": "v09"
+      },
+      "contradiction": {
+        "enum": [
+          "none",
+          "demonstrated",
+          "absent_evidence"
+        ]
+      }
+    },
+    "required": [
+      "assessment_id",
+      "product_id",
+      "version",
+      "measurand_id",
+      "profile",
+      "check_id",
+      "criticality",
+      "applicability",
+      "applicability_reason_code",
+      "applicability_reason",
+      "reporting_status",
+      "verification_status",
+      "evidence_type",
+      "evidence_ref",
+      "independence",
+      "evaluation_scope",
+      "metric",
+      "value",
+      "unit",
+      "threshold",
+      "uncertainty",
+      "lower",
+      "upper",
+      "operator",
+      "decision_rule",
+      "notes",
+      "next_check",
+      "assessor",
+      "date",
+      "approver",
+      "approval_date",
+      "framework_version",
+      "contradiction"
+    ],
+    "additionalProperties": false
+  }
+}

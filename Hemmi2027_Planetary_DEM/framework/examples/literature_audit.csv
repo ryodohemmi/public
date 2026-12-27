@@ -1,0 +1,20 @@
+﻿key,experiment,check_id,profile,reference,finding,new_check,locator,scope
+L22,"1. Mars pair, full site",M05,P4,Finer HiRISE stereo DTM,Width varies with terrain. Slope bias is a separate comparison.,Use not supported under this limit,"Tables 2–3, Figure 7, p. 29",15.99 exceeds 15 (Table 3)
+L22,"1. Mars triplet, full site",M05,P4,Finer HiRISE stereo DTM,Width varies with terrain. Slope bias is a separate comparison.,Slope use undetermined,"Tables 2–3, Figure 7, p. 29",Printed 13.34 passes (Table 3)
+L22,"1. Same triplet, smooth east",M05,P4,Finer HiRISE stereo DTM,Width varies with terrain. Slope bias is a separate comparison.,Use not supported. Local error unknown,"Tables 2–3, Figure 7, p. 29",Printed 16.20 exceeds 15 (Table 2)
+EUR,2. Europa control,I03,P3,Image measures,0.17 px in two networks,Independent landmarks in the same frame,"Table 1, §2.2",Network geometry and coordinate convention
+HN,3. Polar NAC,N01,P2,LOLA after control,Height medians by site,Depth away from tracks,"Tables 3, 6 and Figure 5",Alignment shares altimetry
+BERT,4. Polar shading,H02,P2,Mosaics and laser coverage,Manual inspection of ghost features,Absolute depth at a rim,"Figs. 1, 5",Illumination and shadow masks affect registration
+JIA,"5. ShadowCam shading (Jia et al., 2024)",H01,P2,LOLA DEM and shots,Two profile comparisons,Depth under a different distribution of illumination,Figure 6,Initial topography uses LOLA
+HK,6. Phobos SRC,C01,P3,Reblurred restoration,31.69 dB on h7926_0011_sr3,Landmark coordinates,Table 1,Radiometric fit under the kernel
+JEZ,7. Jezero traces,A01,P4,Rover perspectives,Trace identity can differ from bedding,Dip of a particular bed,"Plain Language Summary, Table 1 and Section 4.2",Requires geological identification
+H,8. Phobos slope,N05,P6,Native and smoothed models,Upper tail changes with scale,Local slope under alternative shapes and gravity models,Abstract and Table on PDF p. 9,Gravity recomputed after smoothing
+BV,9. Bennu shape,A04,P2,Mission requirements,Image and geometry limits differ,Test a specified local distance tolerance,"PDF p. 11, navigation requirements",A requirement is distinct from an achieved error
+VG,10. ETH3D point maps,J01,P3,Aligned ETH3D points,Point head after alignment,Raw absolute position,Author MS Table 3 and §4.3,"Ten frames, Umeyama alignment and valid mask"
+L39,11. DTU implicit surface,ML09,P1,DTU reference,Chamfer distances differed between training settings with and without mask supervision.,Tolerance on a ratio of edge lengths,"Table 1, PDF p. 8",Record mask supervision and background treatment. Check for overlap if training and test regions may coincide.
+SAT,12. Satellite heights,M01,P3,Laser surface and test images,Comparable scenes with and without depth supervision,Transfer between epochs,"Author MS p. 8, Table 2, rows 4 and 7",Record whether sparse points from bundle adjustment supplied depth supervision
+L02,13. Lunar shading,J03,P3,Laser altimetry after fitting,Absolute differences average 2.06 m after refinement,Original absolute placement,"§5.4, p. 662, Figure 4",Each terrain aligned to laser data
+Z,14. DFC tiles,K03,P3,DFC surface comparison,RMSE and Comp1.0 by tile,Joint errors across a roof,"§4.2, Tables 6–7, pp. 10–11","Input counts differ, multi-date imagery"
+G,15. Open scenes,M01,P2,Mill 19 and UrbanScene3D comparisons,View and point-cloud metrics,Clearance in completed regions,"§§4.4–4.5, Tables 6–9, pp. 14–18",Initialization may include generated information
+ROS,16. Lunar south pole,N01,P2,LOLA DEM after control,Spatial differences remain diagnostic,Independent rim and floor samples,"pp. 6, 13 and 19, Figures 17 and 25",Heights after fitting to LOLA
+SON,17. ShadowCam craters,N01 K04,P2,ShadowCam and laser terrain,Matched diameters exclude the smallest bin,Scale response and completeness at 60–90 m,Table 3 and Figure 8,ShadowCam vs. LDEM 87S at 150–400 m

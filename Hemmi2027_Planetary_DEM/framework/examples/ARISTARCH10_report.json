@@ -1,0 +1,39 @@
+[
+  {
+    "assessment_id": "ARISTARCH10_report",
+    "product_id": "ARISTARCH10",
+    "measurand_id": "posting",
+    "profile": "P2",
+    "check_id": "A01",
+    "criticality": "required",
+    "applicability": "applicable",
+    "applicability_reason_code": "",
+    "applicability_reason": "",
+    "reporting_status": "reported",
+    "verification_status": "not_evaluated",
+    "evidence_type": [
+      "metadata"
+    ],
+    "evidence_ref": "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/SDP/NAC_DTM/ARISTARCH10/NAC_DTM_ARISTARCH10_README.TXT",
+    "independence": "no independent slope identified",
+    "evaluation_scope": "README grid spacing",
+    "metric": "posting",
+    "value": "3.0",
+    "unit": "m",
+    "threshold": "",
+    "uncertainty": "",
+    "lower": "",
+    "upper": "",
+    "operator": "none",
+    "decision_rule": "Evidence inventory only",
+    "notes": "posting",
+    "next_check": "Use a separate assessment for performance.",
+    "assessor": "Review illustration",
+    "date": "2026-12-15",
+    "approver": "",
+    "approval_date": "",
+    "framework_version": "v09",
+    "version": "README-2020-05-04",
+    "contradiction": "none"
+  }
+]

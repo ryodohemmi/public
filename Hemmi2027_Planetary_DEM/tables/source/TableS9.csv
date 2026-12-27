@@ -1,0 +1,9 @@
+﻿Entry,Existing place to look,Additional question for the release record
+R1 Product,PDS4 logical_identifier and version_id,"Which version, frame and height definition apply?"
+R2 Acquisition,PDS4 source product references and ISO 19115-1 lineage,Which acquisition and calibration constrain the feature?
+R3 Adjustment,"ISO 19115-1 lineage, process steps",Which points entered the fit?
+R4 Surface,Source products and lineage,"Which heights depend on nearby samples, gap filling or an earlier surface?"
+R5 Reference,Lineage plus quality evaluation under ISO 19157-1,Was the reference reserved for this measurement?
+R6 Scale,ISO 19157-1 quality description and reporting,"Which response, baseline and mask were evaluated?"
+R7 Application,Quality evaluation and reporting,"Which tolerance applies, and which evidence remains absent?"
+R8 Revision,PDS4 version and lineage of processing,Which earlier comparisons remain applicable?
